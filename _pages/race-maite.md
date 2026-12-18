@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: folio
 title: "Race Maite"
 permalink: /race-maite/
 author_profile: false
@@ -17,9 +17,9 @@ Race Maite keeps you focused on the water. Track your starts, monitor laylines, 
 - **Post-Race Review** — Replay your track with performance overlays
 - **Fleet Mode** — Share position with teammates during training sessions
 
-### Download
+### App availability
 
-[App Store](#){: .btn .btn--primary} [Google Play](#){: .btn .btn--inverse}
+[Ask about iOS and Android availability](mailto:usailfasttech@gmail.com?subject=race-maite%20availability){: .btn .btn--primary}
 
 ---
 

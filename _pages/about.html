@@ -1,0 +1,58 @@
+---
+layout: folio
+permalink: /
+title: Umut Soysal
+redirect_from:
+  - /about/
+  - /about.html
+  - /cv/
+  - /cv-json/
+  - /resume
+  - /resume-json
+  - /publications/
+---
+<section class="intro">
+  <h1>Senior software engineer<br>and <em>builder.</em></h1>
+  <p>I’m Umut Soysal. I work on AI agents at Synopsys and co-founded Synch. I also build tools for sailors, from race timers to fleet tracking.</p>
+</section>
+<section id="projects">
+  <h2>Selected projects</h2>
+  <div class="grid">
+    <a href="/synch/">
+      <svg viewBox="0 0 360 228" aria-hidden="true" style="background:#f5ced1">
+        {% for i in (0..20) %}
+        <ellipse cx="180" cy="114" rx="105" ry="48" transform="rotate({{ i | times: 4 | minus: 40 }} 180 114)" fill="none" stroke="#ad2144" stroke-width="2"/>
+        {% endfor %}
+      </svg>
+      <h3>Synch <span>↗</span></h3>
+      <p>An AI matchmaker that learns what people want through conversation.</p>
+    </a>
+    <a href="/race-maite/">
+      <svg viewBox="0 0 360 228" aria-hidden="true" style="background:#204ec2">
+        <g fill="#fff"><path d="M184 29L184 163L99 163Q147 124 184 29"/><path d="M194 53L194 163H252Q216 128 194 53"/><path d="M92 171H267L241 187H116Z"/></g>
+        <path d="M55 193H288M82 201H211" stroke="#95d8ff" stroke-width="2"/>
+        <circle cx="94" cy="65" r="19" fill="#ffad55"/>
+      </svg>
+      <h3>Race Maite <span>↗</span></h3>
+      <p>A sailing app for timing the start, planning tacks and replaying a race.</p>
+    </a>
+    <a href="/fleet-scope/">
+      <svg viewBox="0 0 360 228" aria-hidden="true" style="background:#0c423f">
+        <g stroke="#76c5a9" opacity=".52" fill="none">
+        {% for i in (1..6) %}<circle cx="180" cy="114" r="{{ i | times: 30 }}"/>{% endfor %}
+        <path d="M0 114H360M180 0V228M66 0L294 228M66 228L294 0"/>
+        </g>
+        <path fill="#bcff83" d="M180 114L251 17A120 120 0 0 1 300 114Z" opacity=".25"/>
+        <g fill="#caff91"><path id="boat" d="M0 -14L9 10L0 6L-9 10Z" transform="translate(227 80) rotate(42)"/><path d="M0 -14L9 10L0 6L-9 10Z" transform="translate(137 151) rotate(-35)"/></g>
+        <circle cx="180" cy="114" r="5" fill="white"/>
+      </svg>
+      <h3>Fleet Scope <span>↗</span></h3>
+      <p>A live map for coaches and fleet managers to track vessel positions, speeds and headings.</p>
+    </a>
+  </div>
+</section>
+<section id="experience">
+  <h2>Experience</h2>
+  <div><h3>Synopsys</h3><p>R&amp;D Engineer · Agentic AI and engineering workflows</p></div>
+  <div><h3>Synch</h3><p>Co-founder · AI matchmaking and dating coaching</p></div>
+</section>

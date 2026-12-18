@@ -12,7 +12,7 @@ site_theme               : "air" # The available themes options are "default", "
 title                    : "Umut Soysal"
 title_separator          : "-"
 name                     : &name "Umut Soysal"
-description              : &description "AI researcher sharing publications, projects, and notes."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Senior software engineer, R&D engineer at Synopsys and co-founder of Synch."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://umutsoysal.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -166,6 +166,17 @@ include:
   - _pages
   - files
 exclude:
+  - _pages/cv.md
+  - _pages/cv-json.md
+  - _pages/publications.html
+  - _publications
+  - _teaching
+  - _portfolio
+  - _talks
+  - _posts
+  - files/paper*.pdf
+  - files/slides*.pdf
+  - files/bibtex1.bib
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -190,6 +201,13 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - README.md
+  - PROFILE_README.md
+  - docker-compose.yaml
+  - markdown_generator
+  - scripts
+  - talkmap.py
+  - talkmap*.ipynb
   - tmp
   - vendor
 keep_files:
