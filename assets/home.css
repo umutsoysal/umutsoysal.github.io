@@ -30,6 +30,8 @@ section:not(.intro), footer { border-top: 1px solid #dadcd9; padding: 30px 0 64p
 .grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
 svg { width: 100%; display: block; border-radius: 10px; margin-bottom: 16px; }
 span { float: right; font-weight: 400; }
+.project-title { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; column-gap: 8px; }
+.project-title span { color: #224ec4; font-size: 15px; font-weight: 500; letter-spacing: normal; text-decoration: underline; text-underline-offset: 3px; }
 .grid p { margin-top: 5px; font-size: 16px; }
 #experience div { padding: 12px 0; }
 footer a { display: inline-block; margin: 18px 18px 0 0; overflow-wrap: anywhere; }
