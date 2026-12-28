@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Race Mate – GPS sailing race computer</title>
+  <meta name="description" content="Plan your sailing course, follow live GPS metrics to the next mark and save your race as a GPX track. Race Mate works offline with no account required.">
+  <meta name="theme-color" content="#061729">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="site.css">
+  <link rel="preload" href="assets/regatta.webp" as="image">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap bar">
+    <a class="brand" href="./"><img src="assets/sail.png" width="52" height="52" alt="">Race Mate</a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="support.html">Support</a>
+      <a class="nav-action" href="#download">Get the app <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="scene" aria-hidden="true">
+        <img class="water" src="assets/regatta.webp" alt="" width="1774" height="887" fetchpriority="high">
+        <svg viewBox="0 0 1774 887" class="route" fill="none">
+          <path d="M1065 459L951 251Q916 188 986 183L1190 138" stroke="white" stroke-width="2" stroke-dasharray="8 10" opacity=".8"/>
+          <circle cx="1065" cy="459" r="13" stroke="white" stroke-width="1.5"/>
+          <circle cx="1065" cy="459" r="6" fill="white"/>
+          <circle cx="997" cy="262" r="20" stroke="#ff8c51" stroke-width="1.5"/>
+          <circle cx="997" cy="262" r="29" stroke="#ff8c51" stroke-opacity=".5"/>
+        </svg>
+      </div>
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="eyebrow">GPS sailing computer</p>
+          <h1 id="hero-title">Your race,<br><em>mark by mark.</em></h1>
+          <p class="lead">Set your course, track your speed toward the next mark, and save the whole race on your phone. Even offline.</p>
+          <a class="cta" href="#features">Explore Race Mate <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="demo" hidden>
+          <dl id="metrics" hidden>
+            <div><dt>To mark</dt><dd>1.04 <small>NM</small></dd></div>
+            <div><dt>VMG</dt><dd>6.02 <small>kn</small></dd></div>
+            <div><dt>Speed</dt><dd>6.20 <small>kn</small></dd></div>
+          </dl>
+          <button type="button" aria-controls="metrics" aria-pressed="false"><i></i>Sample race data</button>
+        </div>
+      </div>
+    </section>
+    <section id="features" class="wrap tour" aria-labelledby="tour-title">
+      <div class="guide">
+        <p class="eyebrow">Inside the app</p>
+        <h2 id="tour-title">From the start line<br>to the finish.</h2>
+        <div class="steps">
+          <details name="tour" data-screen="race" open>
+            <summary>Live race metrics</summary>
+            <p>See your distance, bearing and estimated arrival time. Velocity made good (VMG) shows how fast you’re closing on the mark, even when you’re sailing at an angle.</p>
+          </details>
+          <details name="tour" data-screen="courses">
+            <summary>Course library</summary>
+            <p>Start with a Chicago club course or add your own marks. Set a rounding radius for each one, reorder them and share the course with your crew.</p>
+          </details>
+          <details name="tour" data-screen="map">
+            <summary>Offline course map</summary>
+            <p>Follow your position relative to the marks. Zoom in for the approach or pull back to see the next leg. The course plot keeps working without map tiles or cell service.</p>
+          </details>
+        </div>
+      </div>
+      <div class="preview">
+        <div class="phone">
+          <img id="race" src="assets/race.png" alt="Race screen showing velocity made good, speed, distance and bearing" width="645" height="1398">
+          <img id="courses" src="assets/courses.png" alt="Race Mate course library with Chicago club courses" width="645" height="1398" hidden loading="lazy">
+          <img id="map" src="assets/map.png" alt="Boat position on the course plot" width="645" height="1398" hidden loading="lazy">
+        </div>
+      </div>
+    </section>
+    <section id="download" class="band">
+      <div class="wrap downloads">
+        <div>
+          <p class="eyebrow">Get Race Mate</p>
+          <h2>Ready for race day?</h2>
+          <p>Race offline without an account. After the finish, export your GPS track as a GPX file to share with the crew.</p>
+        </div>
+        <div class="platforms">
+          <div><strong>iPhone &amp; iPad</strong> <span>Coming soon</span></div>
+          <a href="https://github.com/umutsoysal/SailRaceComputer/releases"><strong>Android</strong> <span>View APK releases ↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Race Mate</span>
+    <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
+  </footer>
+</body>
+</html>
