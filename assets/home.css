@@ -27,7 +27,7 @@ p { color: #525862; }
 h2 { font-size: 26px; letter-spacing: -.04em; margin-bottom: 24px; }
 h3 { font-size: 22px; letter-spacing: -.035em; }
 section:not(.intro), footer { border-top: 1px solid #dadcd9; padding: 30px 0 64px; }
-.grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 24px; }
+.grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 20px; }
 svg { width: 100%; display: block; border-radius: 10px; margin-bottom: 16px; }
 span { float: right; font-weight: 400; }
 .project-title { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; column-gap: 8px; }
@@ -40,6 +40,12 @@ article h1 { margin-top: 32px; }
 article h2, article h3 { margin: 32px 0 10px; }
 article p, article li { margin-bottom: 14px; }
 article a:hover, footer a:hover { text-decoration: underline; }
+@media (min-width: 1201px) {
+  .project-title span { font-size: 14px; }
+}
+@media (max-width: 1200px) {
+  .grid { grid-template-columns: repeat(3,1fr); }
+}
 @media (max-width: 1040px) {
   .grid { grid-template-columns: repeat(2,1fr); }
 }
